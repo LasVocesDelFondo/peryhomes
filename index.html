@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeryHomes | Casas en venta en España</title>
 <meta name="description" content="Agencia inmobiliaria PeryHomes: compra y vende tu casa en España.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23123a3f'/%3E%3Cpath d='M18 54V24L32 12l14 12v12L32 40' fill='none' stroke='%23e0b060' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20class%3D%22%22%20viewBox%3D%22-10%200%20128%20128%22%20aria-hidden%3D%22true%22%3E%3Crect%20x%3D%22-10%22%20width%3D%22128%22%20height%3D%22128%22%20fill%3D%22%2317211f%22/%3E%3Cpath%20class%3D%22l%22%20pathLength%3D%221%22%20d%3D%22M8%20124V54a46%2046%200%200%201%2092%200V124Z%22%20fill%3D%22none%22%20stroke%3D%22%23c8ab74%22%20stroke-width%3D%224%22/%3E%3Cpath%20class%3D%22l%22%20pathLength%3D%221%22%20d%3D%22M15%20118V55a39%2039%200%200%201%2078%200V118Z%22%20fill%3D%22none%22%20stroke%3D%22%23c8ab74%22%20stroke-width%3D%222.0%22/%3E%3Cpath%20class%3D%22l%22%20pathLength%3D%221%22%20d%3D%22M34%2037L54%2023L74%2037%22%20fill%3D%22none%22%20stroke%3D%22%23c8ab74%22%20stroke-width%3D%225.6%22/%3E%3Cpath%20fill%3D%22%23fff%22%20fill-rule%3D%22evenodd%22%20d%3D%22M28%2044H54C71%2044%2080%2053%2080%2065S70%2087%2053%2087H47V106H54V110H28V106H35V48H28ZM47%2049V82H53C62%2082%2067%2076%2067%2065S62%2049%2053%2049Z%22/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f6;--card:#fff;--ink:#132729;--soft:#526466;--brand:#123a3f;--gold:#e0b060;--line:#d5dddc;color-scheme:light}
+:root{--bg:#f6f7f6;--card:#fff;--ink:#132729;--soft:#526466;--brand:#17211f;--gold:#b89b6a;--line:#d5dddc;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1b1d;--card:#15272a;--ink:#eaf0ef;--soft:#a5b8b8;--brand:#1b4a50;--line:#2c4548;color-scheme:dark}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -64,12 +64,12 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0}dt{col
 
 /* ===== Color y movimiento ===== */
 .card,.card:hover{animation:none}
-#prog{position:fixed;top:0;left:0;height:4px;width:100%;z-index:20;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#e0b060,#e8735a,#8a5cc4,#2bb3a3)}
-#intro{position:fixed;inset:0;z-index:30;background:#0d2c31;display:grid;place-items:center;animation:out .7s 1.5s cubic-bezier(.7,0,.2,1) forwards}
+#prog{position:fixed;top:0;left:0;height:4px;width:100%;z-index:20;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#b89b6a,#58635f,#58635f,#8fa39c)}
+#intro{position:fixed;inset:0;z-index:30;background:#121a18;display:grid;place-items:center;animation:out .7s 1.5s cubic-bezier(.7,0,.2,1) forwards}
 #intro svg{width:130px}#intro path{stroke-dasharray:1;stroke-dashoffset:1;animation:t 1.2s ease forwards}
 @keyframes out{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
 header{transition:background .5s,box-shadow .3s}header .w{transition:height .35s}
-header.min{background:#0d2c31e8;backdrop-filter:blur(10px);box-shadow:0 8px 30px #0004}header.min .w{height:58px}
+header.min{background:#121a18e8;backdrop-filter:blur(10px);box-shadow:0 8px 30px #0004}header.min .w{height:58px}
 .logo svg{transition:transform .5s}.logo:hover svg{transform:rotate(-8deg) scale(1.15)}
 .hero{position:relative;overflow:hidden;min-height:86vh;display:flex;align-items:center;isolation:isolate}
 .hero .w{grid-template-columns:1fr;width:100%}
@@ -82,28 +82,28 @@ header.min{background:#0d2c31e8;backdrop-filter:blur(10px);box-shadow:0 8px 30px
 h1 span{display:inline-block;animation:word .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*.09s + 1.7s)}
 @keyframes word{from{opacity:0;translate:0 60px;rotate:6deg;filter:blur(8px)}}
 .hero p,.hero .btn{animation:word .8s 2.3s both}
-.marquee{overflow:hidden;background:#e0b060;color:#132729;padding:14px 0;white-space:nowrap;font:700 1.2rem 'Libre Caslon Text',serif}
+.marquee{overflow:hidden;background:#b89b6a;color:#132729;padding:14px 0;white-space:nowrap;font:700 1.2rem 'Libre Caslon Text',serif}
 .marquee div{display:inline-block;animation:run 30s linear infinite}.marquee span{margin:0 28px}
 @keyframes run{to{transform:translateX(-50%)}}
-#casas{background:linear-gradient(160deg,#2bb3a31f,transparent 35%,#e8735a1f 70%,#8a5cc41f)}
+#casas{background:linear-gradient(160deg,#8fa39c1f,transparent 35%,#58635f1f 70%,#58635f1f)}
 #vender,#contacto,footer{color:#fff;background-size:300% 300%;animation:flow 14s ease infinite alternate}
 #vender{background-image:linear-gradient(120deg,#2a1b4d,#6b2a5e,#a8443f,#3b2465);border:0}
 #contacto{background-image:linear-gradient(120deg,#06383c,#0f6b66,#1d4e79,#082f3a)}
-footer{background-image:linear-gradient(120deg,#0d2c31,#2a1b4d,#0d2c31)}
+footer{background-image:linear-gradient(120deg,#121a18,#2a1b4d,#121a18)}
 @keyframes flow{to{background-position:100% 100%}}
 #vender .lead,#contacto .lead{color:#fffc}
 #contacto form{background:var(--card);color:var(--ink);padding:26px;border-radius:8px;box-shadow:0 30px 60px #0005}
 input,select,textarea{transition:border-color .3s,box-shadow .3s,translate .3s}
-input:focus,textarea:focus,select:focus{border-color:#0f8a80;box-shadow:0 0 0 4px #2bb3a344;translate:0 -2px}
-h2{position:relative;padding-bottom:14px}h2::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,#e0b060,#e8735a);transition:width 1.1s .3s}
+input:focus,textarea:focus,select:focus{border-color:#0f8a80;box-shadow:0 0 0 4px #8fa39c44;translate:0 -2px}
+h2{position:relative;padding-bottom:14px}h2::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,#b89b6a,#58635f);transition:width 1.1s .3s}
 h2.v::after,dialog h2::after{width:90px}
 .r{opacity:0;translate:0 60px}.r.left{translate:-70px 0}.r.right{translate:70px 0}
 .r.v{opacity:1;translate:0 0}
 .r,.card.r{transition:opacity .8s,translate .9s cubic-bezier(.2,.8,.2,1),transform .2s,box-shadow .3s,border-color .3s}
 ol{list-style:none;padding:0;counter-reset:n}ol li{counter-increment:n;position:relative;padding:0 0 14px 58px}
-ol li::before{content:counter(n);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#e0b060;color:#132729;font-weight:800;scale:0;transition:scale .6s .35s cubic-bezier(.3,1.8,.5,1)}
+ol li::before{content:counter(n);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#b89b6a;color:#132729;font-weight:800;scale:0;transition:scale .6s .35s cubic-bezier(.3,1.8,.5,1)}
 ol li.v::before{scale:1}
-ol li::after{content:"";position:absolute;left:18px;top:40px;width:2px;height:0;background:#e0b060;transition:height .8s .6s}
+ol li::after{content:"";position:absolute;left:18px;top:40px;width:2px;height:0;background:#b89b6a;transition:height .8s .6s}
 ol li.v:not(:last-child)::after{height:calc(100% - 40px)}
 .card{position:relative;overflow:hidden;border-radius:8px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 .card:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px);box-shadow:0 24px 45px #0f4a5040}
@@ -112,7 +112,7 @@ ol li.v:not(:last-child)::after{height:calc(100% - 40px)}
 .marco{display:block;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(110deg,#c9d8d6 30%,#eef3f2 50%,#c9d8d6 70%);background-size:250% 100%;animation:shim 1.6s linear infinite}
 @keyframes shim{to{background-position:-250% 0}}
 .pic{height:100%;transition:scale .8s,filter .5s}.card:hover .pic{scale:1.12;filter:saturate(1.2)}
-.price{transition:color .3s}.card:hover .price{color:#d0604a}
+.price{transition:color .3s}.card:hover .price{color:#8c7246}
 .btn{position:relative;overflow:hidden}
 .rip{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff9;pointer-events:none;animation:rip .7s forwards}
 @keyframes rip{to{scale:18;opacity:0}}
@@ -121,30 +121,112 @@ dialog[open]{animation:pop .5s cubic-bezier(.2,.9,.3,1.2)}
 dialog .pic{animation:zoom 9s ease infinite alternate}@keyframes zoom{to{scale:1.15}}
 dialog dl>*{animation:word .5s both}
 #fab{position:fixed;right:18px;bottom:18px;z-index:10;border-radius:50px;animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 #e0b060cc}100%{box-shadow:0 0 0 20px #e0b06000}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #b89b6acc}100%{box-shadow:0 0 0 20px #b89b6a00}}
 @media(prefers-reduced-motion:reduce){#intro{display:none}.slides i:first-child{opacity:1}.r{opacity:1;translate:none}h2::after{width:90px}ol li::before{scale:1}}
+.esc{position:relative;isolation:isolate;overflow:hidden}
+.esc>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.esc{cursor:grab}
+#calc{background:radial-gradient(circle at 80% 20%,#8fa39c55,transparent 50%),radial-gradient(circle at 10% 90%,#58635f55,transparent 50%),#0b1f2a;color:#fff}
+#calc .two{align-items:center}#calc input{accent-color:#b89b6a;background:none;border:0;padding:0;margin:8px 0 18px}
+#calc output{float:right;font-weight:800;color:#b89b6a}
+.dona{width:min(300px,80vw);aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(closest-side,#0b1f2a 74%,transparent 75%),conic-gradient(#b89b6a var(--p,70%),#58635f 0);transition:rotate 1s;box-shadow:0 0 60px #8fa39c55}
+.dona b{display:block;font:700 2.2rem 'Libre Caslon Text',serif}
+h2.r{transform-origin:bottom;transform:perspective(600px) rotateX(-80deg)}h2.r.v{transform:none;transition:opacity .8s,translate .8s,transform 1s cubic-bezier(.2,1.4,.4,1)}
+#luz{position:fixed;width:420px;height:420px;margin:-210px;border-radius:50%;pointer-events:none;z-index:15;background:radial-gradient(closest-side,#b89b6a30,transparent);left:-999px;mix-blend-mode:screen}
+.hero::after{z-index:-2}
+.agua{display:block;width:100%;height:120px;margin:-60px 0;position:relative;z-index:4;pointer-events:none}
+#hojas{position:fixed;inset:0;width:100%;height:100%;z-index:16;pointer-events:none}
+#telon{position:fixed;inset:0;z-index:25;background:linear-gradient(#8fa39c,#121a18);translate:0 110%;pointer-events:none;border-radius:45% 45% 0 0/12% 12% 0 0}
+#herramientas{background:radial-gradient(circle at 15% 15%,#58635f44,transparent 45%),radial-gradient(circle at 90% 80%,#8fa39c44,transparent 45%),#1d1636;color:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 28px}
+.tabs button{font:800 .95rem Mulish,sans-serif;padding:11px 18px;border-radius:30px;border:1px solid #ffffff55;background:#ffffff10;color:#fff;cursor:pointer;transition:.35s}
+.tabs button[aria-selected=true]{background:#b89b6a;color:#132729;border-color:#b89b6a;scale:1.06}
+#panel{animation:entra .6s cubic-bezier(.2,1,.4,1)}@keyframes entra{from{opacity:0;transform:perspective(900px) rotateY(-25deg) translateX(60px)}}
+#panel input{accent-color:#b89b6a;background:none;border:0;padding:0;margin:8px 0 18px}#panel output{float:right;color:#b89b6a;font-weight:800}
+#panel .dona{background:radial-gradient(closest-side,#1d1636 74%,transparent 75%),conic-gradient(#8fa39c var(--p,50%),#58635f 0)}
+:root{--bg:#f4f4f1;--brand:#17211f;--ink:#1b2422}
+@media(prefers-color-scheme:dark){:root{--bg:#101514;--ink:#e9ebe8}}
+#casas{background:var(--bg)}
+#calc,#vender,footer{background:#17211f;animation:none;color:#fff}
+#herramientas{background:#222d2a}
+#servicios,#compromiso{background:var(--card)}
+section{padding:110px 0}
+.btn{border-radius:0;font-weight:600}.card{border-radius:2px}
+h2{font-size:clamp(2rem,4vw,3rem)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;margin-top:36px}
+.cols>div{border-top:1px solid #b89b6a;padding-top:18px}.cols h3{margin-bottom:8px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font:400 1.2rem 'Libre Caslon Text',serif}
+details[open] p{animation:entra .5s;padding-top:10px}
+.fondo{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.vivo{position:relative;isolation:isolate;overflow:hidden;color:#fff}
+.panel{background:#111917e0;backdrop-filter:blur(5px);padding:clamp(24px,5vw,56px);max-width:760px;border:1px solid #b89b6a66}
+.panel p{margin-bottom:16px}
+#contacto{animation:none;background:#16282a}
+#contacto .two{background:#0f1a1bcc;padding-block:36px;max-width:1060px}
+.logo .nom{font-weight:400;letter-spacing:.08em}.logo svg{width:38px;height:45px}
+#intro svg{width:140px}#intro .l{stroke-dasharray:1}
+.hero{min-height:calc(100vh - 72px);text-align:center;padding:48px 0 80px}
+.hero .w>div{max-width:620px;margin:auto}
+.gran{width:clamp(150px,24vh,250px);filter:drop-shadow(0 12px 30px #000a)}
+.gran .l{stroke-dasharray:1;animation:traza 2.2s 1.6s ease both}@keyframes traza{from{stroke-dashoffset:1}}
+.gran>path:last-child{animation:aparece 1.2s 2.8s both}@keyframes aparece{from{opacity:0;translate:0 10px}}
+.hero .marca{font:400 clamp(2.2rem,6vw,4rem)/1.2 'Libre Caslon Text',serif;letter-spacing:.14em;color:#fff;margin:6px auto;max-width:none}
+.hero h1{font-size:clamp(1.3rem,2.6vw,1.9rem);color:#f1eee6}
+.hero p{margin-inline:auto;text-shadow:0 1px 8px #000}
+.hero::after{background:radial-gradient(ellipse at center,#0a1211c4 20%,#0a121166 60%,#0a121140),linear-gradient(transparent 70%,#0a1211cc)}
+.slides i{animation-name:pase;animation-duration:30s}
+@keyframes pase{0%{opacity:0;transform:scale(1.02)}4%,16.6%{opacity:1}21%,100%{opacity:0;transform:scale(1.14)}}
+
+@media(prefers-reduced-motion:reduce){.slides i:first-child{opacity:1}}
+.slides i{animation:none!important;opacity:0;transform:scale(1.02);transition:opacity 1.4s ease,transform 7s linear!important}
+.slides i.on{opacity:1;transform:scale(1.12)}
+.hero::after{background:radial-gradient(ellipse at center,#0a1211a6 15%,#0a121140 60%,#0a121126),linear-gradient(transparent 75%,#0a121199)}
+
+#sinfotos{position:absolute;left:12px;bottom:12px;max-width:340px;text-align:left;font-size:.85rem;background:#000c;color:#fff;padding:10px 14px}
+.hero::after{z-index:-1;background:radial-gradient(ellipse at center,#08100ce6 20%,#08100c99 50%,#08100c22)}
+.hero{border-bottom:1px solid #b89b6a}
+[data-planta]{position:relative;isolation:isolate;overflow:hidden}
+#nosotros{background:#101d18}
 </style>
 </head>
 <body>
-<div id="intro" aria-hidden="true"><svg viewBox="0 0 40 44"><path pathLength="1" d="M7 43V14L21 3l14 11v13L21 31" fill="none" stroke="#e0b060" stroke-width="3"/></svg></div>
+<div id="intro" aria-hidden="true"><svg class="" viewBox="0 0 108 128" aria-hidden="true"><path class="l" pathLength="1" d="M8 124V54a46 46 0 0 1 92 0V124Z" fill="none" stroke="#c8ab74" stroke-width="1.6"/><path class="l" pathLength="1" d="M15 118V55a39 39 0 0 1 78 0V118Z" fill="none" stroke="#c8ab74" stroke-width="0.8"/><path class="l" pathLength="1" d="M34 37L54 23L74 37" fill="none" stroke="#c8ab74" stroke-width="2.2399999999999998"/><path fill="#fff" fill-rule="evenodd" d="M28 44H54C71 44 80 53 80 65S70 87 53 87H47V106H54V110H28V106H35V48H28ZM47 49V82H53C62 82 67 76 67 65S62 49 53 49Z"/></svg></div>
 <div id="prog"></div>
 <a class="btn" id="fab" data-tel>Llámenos</a>
 <header><div class="w">
-<a class="logo" href="#inicio"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M7 43V14L21 3l14 11v13L21 31" fill="none" stroke="#e0b060" stroke-width="5"/><path d="M17 16h8v8h-8z" fill="#fff"/></svg>PeryHomes</a>
-<nav><a href="#casas">Comprar</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a></nav>
+<a class="logo" href="#inicio"><svg class="" viewBox="0 0 108 128" aria-hidden="true"><path class="l" pathLength="1" d="M8 124V54a46 46 0 0 1 92 0V124Z" fill="none" stroke="#c8ab74" stroke-width="3"/><path class="l" pathLength="1" d="M15 118V55a39 39 0 0 1 78 0V118Z" fill="none" stroke="#c8ab74" stroke-width="1.5"/><path class="l" pathLength="1" d="M34 37L54 23L74 37" fill="none" stroke="#c8ab74" stroke-width="4.199999999999999"/><path fill="#fff" fill-rule="evenodd" d="M28 44H54C71 44 80 53 80 65S70 87 53 87H47V106H54V110H28V106H35V48H28ZM47 49V82H53C62 82 67 76 67 65S62 49 53 49Z"/></svg><span class="nom">PeryHomes</span></a>
+<nav><a href="#nosotros">Nosotros</a><a href="#casas">Comprar</a><a href="#calc">Hipoteca</a><a href="#herramientas">Herramientas</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a></nav>
 <a class="btn" data-tel>Llamar</a>
 </div></header>
 
 <main id="inicio">
-<div class="hero"><div class="slides"><i style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=75')"></i><i style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=75')"></i><i style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=75')"></i></div><div class="w">
-<div><h1 aria-label="Su próxima casa, con las cuentas claras"><span aria-hidden="true" style="--i:0">Su</span> <span aria-hidden="true" style="--i:1">próxima</span> <span aria-hidden="true" style="--i:2">casa,</span> <span aria-hidden="true" style="--i:3">con</span> <span aria-hidden="true" style="--i:4">las</span> <span aria-hidden="true" style="--i:5">cuentas</span> <span aria-hidden="true" style="--i:6">claras</span></h1>
+<div class="hero vivo" data-fondo="hojas"><div class="w">
+<div><svg class="gran" viewBox="0 0 108 128" aria-hidden="true"><path class="l" pathLength="1" d="M8 124V54a46 46 0 0 1 92 0V124Z" fill="none" stroke="#c8ab74" stroke-width="1.6"/><path class="l" pathLength="1" d="M15 118V55a39 39 0 0 1 78 0V118Z" fill="none" stroke="#c8ab74" stroke-width="0.8"/><path class="l" pathLength="1" d="M34 37L54 23L74 37" fill="none" stroke="#c8ab74" stroke-width="2.2399999999999998"/><path fill="#fff" fill-rule="evenodd" d="M28 44H54C71 44 80 53 80 65S70 87 53 87H47V106H54V110H28V106H35V48H28ZM47 49V82H53C62 82 67 76 67 65S62 49 53 49Z"/></svg>
+<p class="marca">PeryHomes</p>
+<h1 aria-label="Su próxima casa, con las cuentas claras"><span aria-hidden="true" style="--i:0">Su</span> <span aria-hidden="true" style="--i:1">próxima</span> <span aria-hidden="true" style="--i:2">casa,</span> <span aria-hidden="true" style="--i:3">con</span> <span aria-hidden="true" style="--i:4">las</span> <span aria-hidden="true" style="--i:5">cuentas</span> <span aria-hidden="true" style="--i:6">claras</span></h1>
 <p>Compraventa de viviendas en España. Le explicamos cada dato, cada gasto y cada paso antes de que firme nada.</p>
 <a class="btn" href="#casas">Ver casas en venta</a><a class="btn alt" href="#vender">Vender mi casa</a></div>
 
 </div></div>
 
-<div class="marquee" aria-hidden="true"><div><span>Madrid</span><span>Toledo</span><span>Alicante</span><span>Sevilla</span><span>Barcelona</span><span>Asturias</span><span>Cádiz</span><span>Pontevedra</span><span>Madrid</span><span>Toledo</span><span>Alicante</span><span>Sevilla</span><span>Barcelona</span><span>Asturias</span><span>Cádiz</span><span>Pontevedra</span><span>Madrid</span><span>Toledo</span><span>Alicante</span><span>Sevilla</span><span>Barcelona</span><span>Asturias</span><span>Cádiz</span><span>Pontevedra</span><span>Madrid</span><span>Toledo</span><span>Alicante</span><span>Sevilla</span><span>Barcelona</span><span>Asturias</span><span>Cádiz</span><span>Pontevedra</span></div></div>
-<section id="casas"><div class="w">
+<section id="nosotros" class="vivo" data-planta="bambu"><div class="w"><div class="panel">
+<h2>Quiénes somos</h2>
+<p>PeryHomes es una agencia inmobiliaria dedicada a la compraventa de viviendas en España. Trabajamos para que una de las decisiones más importantes de su vida se tome con información y sin prisas.</p>
+<p>Una casa no es solo una superficie y un precio. Es su ubicación, su estado, sus documentos, sus gastos y lo que supondrá vivir en ella. Por eso explicamos cada punto con palabras claras, también los que no favorecen la venta.</p>
+<p>Acompañamos tanto a quien compra como a quien vende: desde la primera llamada hasta la entrega de llaves ante notario.</p>
+</div></div></section>
+
+<section data-planta="pasto" data-3d="casa" id="servicios" class="esc"><div class="w"><h2>Qué hacemos por usted</h2>
+<div class="cols">
+<div><h3>Venta de su vivienda</h3><p>Estudiamos la zona, proponemos un precio razonado, preparamos el anuncio y filtramos las visitas.</p></div>
+<div><h3>Búsqueda para compradores</h3><p>Escuchamos qué necesita y cuánto puede gastar, y le enseñamos solo lo que encaja.</p></div>
+<div><h3>Revisión documental</h3><p>Antes de reservar, comprobamos la nota simple, las cargas, el IBI y los gastos de comunidad.</p></div>
+<div><h3>Negociación y reserva</h3><p>Trasladamos las ofertas y dejamos por escrito precio, plazos y condiciones de la señal.</p></div>
+<div><h3>Financiación</h3><p>Le ayudamos a preparar la documentación que pedirá su banco y a comparar condiciones.</p></div>
+<div><h3>Notaría y entrega</h3><p>Coordinamos la cita, revisamos los últimos pagos y le indicamos el cambio de suministros.</p></div>
+</div></div></section>
+
+<section data-planta="olivo" data-3d="llave" id="casas" class="esc"><div class="w">
 <h2>Casas en venta</h2>
 <p class="lead" id="aviso"></p>
 <div class="filters">
@@ -156,13 +238,41 @@ dialog dl>*{animation:word .5s both}
 <div class="grid" id="grid"></div>
 </div></section>
 
-<section class="band" id="vender"><div class="w two">
+<section data-planta="helecho" id="calc" class="esc" data-3d="casa,llave"><div class="w two">
+<div><h2>Calcule su hipoteca</h2><p>Mueva los controles para estimar la cuota mensual.</p>
+<label>Precio de la vivienda <output></output><input type="range" id="cp" min="80000" max="1000000" step="5000" value="250000"></label>
+<label>Entrada <output></output><input type="range" id="ce" min="10" max="60" value="20"></label>
+<label>Plazo <output></output><input type="range" id="ca" min="5" max="30" value="25"></label>
+<label>Interés anual <output></output><input type="range" id="ci" min="1" max="7" step="0.1" value="3"></label></div>
+<div><div class="dona"><div><b id="cuota"></b>al mes<br><small id="det"></small></div></div>
+<p><small>Cálculo orientativo de cuota constante. No incluye impuestos, gastos ni seguros, y no es una oferta de financiación.</small></p></div>
+</div></section>
+
+<section data-planta="hiedra" data-3d="casa" id="herramientas" class="esc"><div class="w"><h2>Herramientas para decidir</h2>
+<div class="tabs" role="tablist"></div>
+<div class="two" id="panel"><div id="campos"></div><div><div class="dona"><div><b id="res"></b><span id="sub"></span></div></div><p id="nota"></p></div></div>
+</div></section>
+
+<section data-planta="eucalipto" id="compromiso"><div class="w"><h2>Nuestro compromiso</h2>
+<div class="cols">
+<div><h3>Honorarios por escrito</h3><p>Sabrá cuánto cobramos, quién lo paga y cuándo, antes de encargarnos nada.</p></div>
+<div><h3>Anuncios veraces</h3><p>Superficies, estado y certificado energético tal como constan en la documentación.</p></div>
+<div><h3>Sus datos, protegidos</h3><p>Los usamos para atender su consulta y puede pedir que los borremos.</p></div>
+</div>
+<h2 style="margin-top:80px">Preguntas frecuentes</h2>
+<details><summary>¿Qué documentos necesito para vender?</summary><p>Lo habitual es la escritura, el DNI, el último recibo del IBI, el certificado energético y el certificado de deudas de la comunidad. Según la comunidad autónoma o el municipio pueden pedirse otros.</p></details>
+<details><summary>¿Qué es una nota simple?</summary><p>Un extracto del Registro de la Propiedad que indica quién es el titular y si la vivienda tiene hipotecas, embargos u otras cargas.</p></details>
+<details><summary>¿Qué son las arras?</summary><p>Una cantidad que se entrega para reservar la compra. Sus consecuencias dependen de lo que diga el contrato, así que léalo con calma antes de firmar.</p></details>
+<details><summary>¿Qué gastos tiene el comprador además del precio?</summary><p>Impuestos, notaría, registro y, si la hay, gestoría y tasación. Puede estimarlos en nuestras herramientas.</p></details>
+</div></section>
+
+<section data-planta="palmera" data-3d="llave" id="vender" class="esc"><div class="w two">
 <div><h2>Venda su casa con nosotros</h2>
 <p class="lead">Déjenos sus datos o llámenos. La primera consulta no le compromete a nada.</p></div>
 <ol><li><b>Visitamos la vivienda</b> y revisamos su documentación.</li><li><b>Proponemos un precio</b> razonado con las características y la zona.</li><li><b>Acordamos por escrito</b> los honorarios y condiciones antes de anunciarla.</li><li><b>Gestionamos visitas y ofertas</b> hasta la firma ante notario.</li></ol>
 </div></section>
 
-<section id="contacto"><div class="w two">
+<section id="contacto" class="vivo" data-planta="monstera"><div class="w two">
 <div><h2>Contacte con nosotros</h2>
 <p>Para consultar dudas o vender su casa, llámenos:</p>
 <a class="tel" data-tel id="telTxt"></a>
@@ -185,6 +295,7 @@ dialog dl>*{animation:word .5s both}
 <button data-legal="aviso">Aviso legal</button><button data-legal="priv">Privacidad</button><button data-legal="cook">Cookies</button></div></footer>
 <dialog id="dlg"><button class="btn x" aria-label="Cerrar">✕</button><div id="dc"></div></dialog>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 /* ===== CAMBIE AQUÍ SUS DATOS ===== */
 const EMPRESA={
@@ -211,7 +322,7 @@ const CASAS=[
 ["Casa gallega con finca","Sanxenxo","Pontevedra",438000,220,1200,4,3,1998,"D","Galería acristalada, bodega y finca cerrada."]];
 
 const $=s=>document.querySelector(s), eur=n=>n.toLocaleString("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0,useGrouping:true});
-const FOTOS="1568605114967-8130f3a36994 1570129477492-45c003edd2be 1613490493576-7fde63acd811 1523217582562-09d0def993a6 1518780664697-55e3ad937233 1564013799919-ab600027ffc6 1449844908441-8829872d2607 1600585154340-be6161a56a0c 1512917774080-9991f1c4c750 1600596542815-ffad4c1539a9".split(" ");
+const FOTOS="1613977257592-4871e5fcd7c4 1763909130793-68be9aaa3407 1717167398817-121e3c283dbb 1416331108676-a22ccb276e35 1782067171104-5278b1455a86 1619381214782-3ae09a2ce563 1733235014318-6e8108f50510 1673147056688-4df20283643b 1716175005414-cc86be72ed82 1763909130793-68be9aaa3407".split(" ");
 function foto(c,i){
  const u=c[11]||`https://images.unsplash.com/photo-${FOTOS[i%10]}?auto=format&fit=crop&w=900&q=75`;
  return `<span class="marco"><img class="pic" src="${u}" alt="${c[0]} en ${c[1]}" onerror="this.alt='Fotografía no disponible'"></span>`;
@@ -255,7 +366,7 @@ $("#form").onsubmit=async e=>{
 const LEGAL={
  aviso:["Aviso legal",`Titular: ${E.razon}, NIF ${E.nif}. Domicilio: ${E.direccion}. Contacto: ${E.email}. [Añadir datos registrales]`],
  priv:["Política de privacidad",`Responsable: ${E.razon} (${E.nif}). Usamos sus datos solo para atender su consulta, con base en su consentimiento. No se ceden salvo obligación legal. [Indicar proveedores y plazo de conservación]. Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a ${E.email}, y reclamar ante la Agencia Española de Protección de Datos.`],
- cook:["Cookies","Esta web no instala cookies propias ni de analítica. Carga tipografías desde Google Fonts y fotografías desde Unsplash, lo que comunica su dirección IP a esos servicios. Si añade analítica o publicidad, actualice este texto y pida consentimiento."]};
+ cook:["Cookies","Esta web no instala cookies propias ni de analítica. Carga tipografías desde Google Fonts y fotografías desde Unsplash y la librería 3D desde cdnjs, lo que comunica su dirección IP a esos servicios. Si añade analítica o publicidad, actualice este texto y pida consentimiento."]};
 document.querySelectorAll("[data-legal]").forEach(b=>b.onclick=()=>{const[t,x]=LEGAL[b.dataset.legal];abrir(`<div class="body"><h2>${t}</h2><p>${x}</p></div>`)});
 
 /* ===== Animaciones ===== */
@@ -271,8 +382,7 @@ function iniciar(){
 }
 function scroll(){const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
  $("#prog").style.transform=`scaleX(${max?y/max:0})`;
- $("header").classList.toggle("min",y>40);
- if(!calma&&y<innerHeight)$(".slides").style.setProperty("--par",y*.35+"px")}
+ $("header").classList.toggle("min",y>40);}
 addEventListener("scroll",scroll,{passive:true});
 $("#grid").addEventListener("pointermove",e=>{const c=e.target.closest(".card");if(!c||calma||e.pointerType!="mouse")return;const r=c.getBoundingClientRect();
  c.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*9+"deg");c.style.setProperty("--rx",(.5-(e.clientY-r.top)/r.height)*9+"deg")});
@@ -280,6 +390,229 @@ $("#grid").addEventListener("pointerout",e=>{const c=e.target.closest(".card");i
 document.addEventListener("pointerdown",e=>{const b=e.target.closest(".btn");if(!b||calma)return;const r=b.getBoundingClientRect(),o=document.createElement("span");o.className="rip";o.style.left=e.clientX-r.left+"px";o.style.top=e.clientY-r.top+"px";b.append(o);setTimeout(()=>o.remove(),700)});
 iniciar();scroll();
 pintar();
+
+/* ===== Herramienta: hipoteca ===== */
+let actual=0;
+function calcular(){
+ const P=+$("#cp").value,E=+$("#ce").value,A=+$("#ca").value,I=+$("#ci").value;
+ [eur(P),E+" % ("+eur(P*E/100)+")",A+" años",I.toLocaleString("es-ES")+" %"].forEach((t,k)=>document.querySelectorAll("#calc output")[k].textContent=t);
+ const C=P*(1-E/100),r=I/1200,n=A*12,q=C*r/(1-Math.pow(1+r,-n)),interes=q*n-C,desde=actual,t0=performance.now();actual=q;
+ (function paso(t){if(actual!==q)return;const k=Math.min(1,Math.max(0,(t-t0)/500));$("#cuota").textContent=eur(desde+(q-desde)*k);if(k<1)requestAnimationFrame(paso)})(t0);
+ $("#det").textContent="Intereses totales: "+eur(interes);
+ $(".dona").style.setProperty("--p",(C/(C+interes)*100)+"%");
+}
+["#cp","#ce","#ca","#ci"].forEach(x=>$(x).oninput=calcular);calcular();
+
+/* ===== Botones magnéticos ===== */
+if(!calma&&matchMedia("(pointer:fine)").matches){
+ document.querySelectorAll(".btn:not(.x)").forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.translate=(e.clientX-r.left-r.width/2)*.25+"px "+(e.clientY-r.top-r.height/2)*.35+"px"};b.onpointerleave=()=>b.style.translate=""});
+}
+
+/* ===== Escenas 3D ===== */
+function objeto(tipo){
+ const T=THREE,g=new T.Group(),mat=c=>new T.MeshStandardMaterial({color:c,roughness:.35,metalness:.3});
+ const add=(geo,c,x=0,y=0,z=0,rz=0,ry=0)=>{const m=new T.Mesh(geo,mat(c));m.position.set(x,y,z);m.rotation.set(0,ry,rz);g.add(m);return m};
+ const B=(a,b,c)=>new T.BoxGeometry(a,b,c),C=(a,b,h,n=24)=>new T.CylinderGeometry(a,b,h,n),R=(r,t)=>new T.TorusGeometry(r,t,12,32);
+ const oro=0xb89b6a,teal=0x8fa39c,coral=0x58635f,blanco=0xf1f1ee,gris=0x56666b;
+ if(tipo=="casa"){
+  const muro=0xf2efe8,teja=0x34403f,madera=0x7a5537,luz=0xf0cf85,verde=0x4d6b4a;
+  const tejado=(w,h,d,x,y)=>{const f=new T.Shape();f.moveTo(-w/2,0);f.lineTo(0,h);f.lineTo(w/2,0);const e=new T.ExtrudeGeometry(f,{depth:d,bevelEnabled:false});e.translate(0,0,-d/2);add(e,teja,x,y)};
+  const ventana=(x,y,z,w=.3,h=.34)=>{add(B(w+.07,h+.07,.04),gris,x,y,z);add(B(w,h,.04),luz,x,y,z+.012).material.emissive.set(0x7a5a20);add(B(.022,h,.02),gris,x,y,z+.04);add(B(w,.022,.02),gris,x,y,z+.04);add(B(w+.14,.05,.1),muro,x,y-h/2-.06,z+.03)};
+  add(C(2,2.1,.14,48),0x26352d,0,-.72);
+  add(B(1.7,1.2,1.2),muro,-.25,0);tejado(2,.7,1.45,-.25,.6);
+  add(B(1,.75,1),0xd9d2c3,1.05,-.25,.1);add(B(1.14,.08,1.14),teja,1.05,.17,.1);
+  add(B(.2,.55,.2),0x8b6f5a,-.75,1.05,-.2);add(B(.26,.07,.26),gris,-.75,1.35,-.2);
+  add(B(.34,.62,.05),madera,-.25,-.29,.62);add(C(.025,.025,.04,8),oro,-.15,-.3,.66);add(B(.58,.06,.3),gris,-.25,.08,.73);add(B(.52,.06,.22),muro,-.25,-.62,.72);
+  [-.82,.32].forEach(x=>{ventana(x,-.2,.62);ventana(x,.33,.62)});ventana(-.25,.33,.62,.26);ventana(1.05,-.24,.62,.6,.4);
+  add(new T.CircleGeometry(.13,24),luz,-.25,.92,.735);
+  [[-1.55,.35],[1.7,-.45]].forEach(([x,z])=>{add(C(.05,.07,.45,8),madera,x,-.45,z);[[0,0,.3],[.14,.2,.22],[-.12,.24,.2]].forEach(q=>add(new T.IcosahedronGeometry(q[2],1),verde,x+q[0],-.1+q[1],z))});
+  for(let i=0;i<7;i++){add(B(.06,.2,.04),muro,.35+i*.22,-.55,1.05)}add(B(1.4,.035,.03),muro,1,-.51,1.05);
+  [-.62,.12].forEach(x=>add(new T.IcosahedronGeometry(.14,1),verde,x,-.56,.8));
+ }
+ if(tipo=="llave"){add(R(.45,.09),oro,-.85);add(R(.27,.035),oro,-.85);add(new T.SphereGeometry(.09,16,16),oro,-1.39);
+  add(C(.085,.085,1.55,20),oro,.3,0,0,Math.PI/2);[-.36,-.18].forEach(x=>add(C(.15,.15,.07,20),oro,x,0,0,Math.PI/2));
+  add(B(.12,.42,.09),oro,.72,-.25);add(B(.1,.26,.09),oro,.9,-.17);add(B(.14,.36,.09),oro,1.05,-.22);add(new T.SphereGeometry(.09,16,16),oro,1.08);
+  g.traverse(o=>{if(o.isMesh){o.material.metalness=.65;o.material.roughness=.28}})}
+ if(tipo=="portatil"){add(B(1.6,.08,1.1),gris);add(B(1.6,1,.06),gris,0,.52,-.55);add(B(1.45,.86,.02),teal,0,.52,-.51)}
+ if(tipo=="taza"){add(C(.45,.38,.9),coral);add(R(.25,.07),coral,.48);add(C(.39,.39,.02),0x4a2c1d,0,.45)}
+ if(tipo=="lapiz"){add(C(.12,.12,1.7,6),oro);add(new T.ConeGeometry(.12,.3,6),0xd8b08c,0,1);add(C(.13,.13,.2),coral,0,-.95)}
+ if(tipo=="carpeta"){add(B(1.3,1,.14),teal);add(B(.5,.18,.14),teal,-.35,.57);add(B(1.15,.9,.05),blanco,0,.07,.1)}
+ if(tipo=="regla"){add(B(2,.35,.07),oro);for(let i=0;i<12;i++)add(B(.025,i%3?.09:.16,.02),gris,-.88+i*.16,.1,.05)}
+ if(tipo=="moneda"){add(C(.5,.5,.12,40),oro).rotation.x=Math.PI/2;add(R(.34,.035),0xb8863a,0,0,.08)}
+ if(tipo=="cartel"){add(C(.06,.06,1.8),gris,-.6,-.2);add(B(1.2,.75,.08),coral,.05,.35);add(B(.8,.1,.02),blanco,.05,.45,.06);add(B(.6,.1,.02),blanco,.05,.22,.06)}
+ if(tipo=="telefono"){add(B(.75,1.45,.12),gris);add(B(.65,1.2,.02),teal,0,.02,.08)}
+ if(tipo=="calculadora"){add(B(1,1.4,.18),gris);add(B(.8,.3,.04),teal,0,.45,.1);for(let i=0;i<9;i++)add(B(.19,.17,.08),i==8?coral:blanco,(i%3-1)*.27,.05-Math.floor(i/3)*.25,.11)}
+ return g;
+}
+function escena(sec){
+ const T=THREE,cv=document.createElement("canvas");sec.prepend(cv);
+ let ren;try{ren=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch{cv.remove();return}
+ cv.addEventListener("webglcontextlost",e=>e.preventDefault());
+ cv.addEventListener("webglcontextrestored",()=>medir());
+ ren.setPixelRatio(Math.min(devicePixelRatio,1.5));
+ const sc=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,100),ray=new T.Raycaster(),m=new T.Vector2(9,9);cam.position.z=12;
+ sc.add(new T.HemisphereLight(0xffffff,0x335566,1));const l=new T.DirectionalLight(0xffffff,.8);l.position.set(3,5,6);sc.add(l);
+ const obs=sec.dataset["3d"].split(",").map((t,i)=>{const o=objeto(t);o.userData={i,x:0,y:0,vx:0,vy:0,giro:0,s:1};sc.add(o);return o});
+ let W=0,H=0,visible=false,drag=null,lx=0,ly=0;
+ function medir(){W=sec.clientWidth;H=sec.clientHeight;if(!W)return;ren.setSize(W,Math.min(H,2000),false);cv.style.height=Math.min(H,2000)+"px";cam.aspect=W/Math.min(H,2000);cam.updateProjectionMatrix();
+  const hh=Math.tan(Math.PI/8)*12,hw=hh*cam.aspect,n=obs.length;
+  obs.forEach((o,i)=>{const u=o.userData,lado=i%2?1:-1;u.x=lado*hw*(i<2?.55:.86);u.y=hh*(.78-1.56*i/(n-1));u.s=W<700?.45:.85;
+   if(sec.classList.contains("hero")){const s0=sec.getBoundingClientRect(),g=sec.querySelector(".gran").getBoundingClientRect(),alto=Math.min(H,2000),ppu=alto/(2*hh),movil=W<900;
+    const px=W/2+(i%2?1:-1)*(movil?W*.37:Math.min(W*.34,400)),py=g.top-s0.top+g.height*(i<2?.12:.88);
+    u.x=(px/W*2-1)*hw;u.y=(1-py/alto*2)*hh;u.s=(movil?72:165)/((i==0||i==3?4:2.7)*ppu)}
+   o.position.set(u.x,u.y,0)});
+  if(n==1){const alto=Math.min(H,2000),ppu=alto/(2*hh),abajo=sec.id=="vender",margen=Math.max(W<900?55:120,(W-1140)/2+90),o=obs[0],u=o.userData;
+   const px=abajo?margen+40:W-margen,py=abajo?alto-110:(W<900?70:150);
+   u.x=(px/W*2-1)*hw;u.y=(1-py/alto*2)*hh;u.s=(W<900?70:170)/((sec.dataset["3d"]=="casa"?4:2.7)*ppu);o.position.set(u.x,u.y,0)}
+  dibujar(0)}
+ function apuntar(e){const r=cv.getBoundingClientRect();m.set((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2)}
+ function tocado(){ray.setFromCamera(m,cam);let o=ray.intersectObjects(obs,true)[0]?.object;while(o&&o.parent!==sc)o=o.parent;return o}
+ sec.addEventListener("pointermove",e=>{apuntar(e);if(drag){drag.userData.vx+=(e.clientX-lx)*.004;drag.userData.vy+=(e.clientY-ly)*.004;lx=e.clientX;ly=e.clientY}});
+ sec.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,input,select,textarea,label,form"))return;apuntar(e);drag=tocado();if(drag){drag.userData.giro=.45;lx=e.clientX;ly=e.clientY}});
+ addEventListener("pointerup",()=>drag=null);
+ sec.addEventListener("pointerleave",()=>m.set(9,9));
+ function dibujar(t){
+  const sobre=tocado();
+  obs.forEach(o=>{const u=o.userData,f=t/1000+u.i*1.7;
+   const p=o.position.clone().project(cam),dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx*cam.aspect,dy);
+   const huye=!sec.classList.contains("hero")&&!drag&&d<.45&&o!==sobre?(.45-d)*3:0;
+   o.position.x+=(u.x+dx*huye*3-o.position.x)*.06;o.position.y+=(u.y+dy*huye*3+Math.sin(f)*.15-o.position.y)*.06;
+   u.vx*=.95;u.vy*=.95;u.giro*=.96;
+   u.ang=(u.ang||0)+u.vx*.3+u.giro;
+   const tipo=sec.dataset["3d"].split(",")[u.i];
+   if(tipo=="casa"){o.rotation.set(.28+u.vy,-.35+Math.sin(f*.35)*.45+u.ang,0)}
+   else{o.rotation.set(Math.sin(f*.5)*.35+u.vy,Math.sin(f*.6)*.6+u.ang,.55+Math.sin(f*.4)*.15)}
+   o.scale.setScalar(o.scale.x+((o===sobre?1.35:1)*u.s-o.scale.x)*.12)});
+  ren.render(sc,cam)}
+ new ResizeObserver(medir).observe(sec);
+ new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(sec);
+ if(!calma)(function bucle(t){if(visible&&!document.hidden)dibujar(t);requestAnimationFrame(bucle)})(0);
+}
+if(window.THREE)document.querySelectorAll("[data-3d]").forEach(escena);
+
+/* ===== Más herramientas ===== */
+const pct=n=>n.toLocaleString("es-ES",{maximumFractionDigits:2})+" %";
+/* campo: [nombre, mínimo, máximo, paso, inicial, es porcentaje] */
+const UTIL=[
+["Gastos de compra",[["Precio",60000,1000000,5000,250000],["Impuesto de compra",4,13,.5,8,1],["Notaría, registro y gestoría",.5,3,.1,1.5,1]],
+ ([p,i,g])=>[eur(p*(1+(i+g)/100)),"coste total",100/(1+(i+g)/100),`Impuestos y gastos: ${eur(p*(i+g)/100)}. El tipo depende de la comunidad y del inmueble: confírmelo.`]],
+["¿Cuánto puedo pagar?",[["Ingresos netos al mes",1000,10000,100,2800],["Otras cuotas al mes",0,2000,50,0],["Ahorro disponible",10000,300000,5000,60000]],
+ ([ing,d,a])=>{const q=Math.max(0,ing*.35-d),r=.03/12,C=q*(1-Math.pow(1+r,-300))/r,P=Math.min((C+a)/1.1,a/.3);return[eur(P),"precio orientativo",P?Math.min(100,a/P*100):0,"Supone cuotas de hasta el 35 % de sus ingresos, 25 años al 3 %, 80 % de financiación y 10 % de gastos. Cada banco aplica sus criterios."]}],
+["Rentabilidad de alquiler",[["Precio de compra",60000,800000,5000,180000],["Alquiler al mes",300,4000,25,850],["Gastos al año",0,8000,100,1500]],
+ ([p,a,g])=>{const n=(a*12-g)/(p*1.1)*100;return[pct(n),"rentabilidad neta",Math.max(0,n*10),`Bruta: ${pct(a*1200/p)}. No incluye IRPF, hipoteca ni meses sin alquilar.`]}],
+["Si vende su casa",[["Precio de venta",60000,1500000,5000,300000],["Hipoteca pendiente",0,800000,5000,90000],["Honorarios de agencia",1,6,.5,3,1],["Plusvalía y otros gastos",0,30000,500,4000]],
+ ([p,h,f,o])=>{const n=p-h-p*f/100*1.21-o;return[eur(n),"le quedaría",Math.max(0,n/p*100),"Honorarios con IVA del 21 %. No incluye el IRPF por la ganancia. Los honorarios se pactan por escrito."]}]];
+let previo="";
+UTIL.forEach(([nombre,campos,f],k)=>{const b=document.createElement("button");b.textContent=nombre;b.setAttribute("role","tab");$(".tabs").append(b);
+ b.onclick=()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x==b));
+  $("#campos").innerHTML=campos.map(c=>`<label>${c[0]} <output></output><input type="range" min="${c[1]}" max="${c[2]}" step="${c[3]}" value="${c[4]}"></label>`).join("");
+  const calc=()=>{const v=[...document.querySelectorAll("#campos input")].map(x=>+x.value);
+   document.querySelectorAll("#campos output").forEach((o,j)=>o.textContent=campos[j][5]?pct(v[j]):eur(v[j]));
+   const[res,sub,p,nota]=f(v);$("#res").textContent=res;$("#sub").textContent=sub;$("#nota").textContent=nota;$("#panel .dona").style.setProperty("--p",p+"%");
+   if(!calma&&res!==previo)$("#res").animate([{scale:1.18},{scale:1}],250);previo=res};
+  $("#campos").oninput=calc;calc();
+  const pn=$("#panel");pn.style.animation="none";pn.offsetWidth;pn.style.animation="";
+ };
+});
+$(".tabs button").click();
+
+
+/* ===== Fondos vivos: follaje y agua ===== */
+document.querySelectorAll(".cols>div,details,.panel").forEach((e,k)=>ver(e,"",k%3*120));
+document.querySelectorAll("[data-fondo]").forEach(sec=>{
+ const c=document.createElement("canvas");c.className="fondo";c.setAttribute("aria-hidden","true");sec.prepend(c);
+ const x=c.getContext("2d"),agua=sec.dataset.fondo=="agua";
+ let W,H,hojas=[],A,B,img,gw,gh,visible=false,mx=-999,my=-999,n=0;
+ const tonos=["#1f3a2b","#2d5038","#3f6645","#587a4c","#748c55"].map(col=>{const s=document.createElement("canvas");s.width=80;s.height=44;const g=s.getContext("2d");
+  g.fillStyle=col;g.beginPath();g.moveTo(2,22);g.quadraticCurveTo(34,-8,78,22);g.quadraticCurveTo(34,52,2,22);g.fill();
+  g.strokeStyle="#ffffff30";g.beginPath();g.moveTo(4,22);g.lineTo(74,22);for(let i=18;i<62;i+=11){g.moveTo(i,22);g.lineTo(i+9,12);g.moveTo(i,22);g.lineTo(i+9,32)}g.stroke();return s});
+ function medir(){W=sec.clientWidth;H=sec.clientHeight;if(!W||!H)return;
+  if(agua){gw=Math.ceil(W/5);gh=Math.ceil(H/5);c.width=gw;c.height=gh;A=new Float32Array(gw*gh);B=new Float32Array(gw*gh);img=x.createImageData(gw,gh)}
+  else{c.width=W;c.height=H;const paso=Math.max(34,Math.sqrt(W*H/900));hojas=[];
+   for(let j=0;j<H+paso;j+=paso)for(let i=0;i<W+paso;i+=paso)hojas.push({x:i+Math.random()*paso-paso/2,y:j+Math.random()*paso-paso/2,dx:0,dy:0,a:Math.random()*6.3,t:paso*(1.6+Math.random()*.8),s:tonos[Math.random()*5|0]});
+   hojas.sort(()=>Math.random()-.5)}
+  pinta(0)}
+ function gota(px,py,f){const i=px/5|0,j=py/5|0;if(i>1&&j>1&&i<gw-2&&j<gh-2){A[j*gw+i]+=f;A[j*gw+i+1]+=f/2;A[j*gw+i-1]+=f/2;A[(j+1)*gw+i]+=f/2;A[(j-1)*gw+i]+=f/2}}
+ function pinta(t){
+  if(agua){
+   if(!calma&&++n%18==0)gota(Math.random()*W,Math.random()*H,90);
+   for(let j=1;j<gh-1;j++)for(let i=1,k=j*gw+1;i<gw-1;i++,k++)B[k]=((A[k-1]+A[k+1]+A[k-gw]+A[k+gw])/2-B[k])*.975;
+   [A,B]=[B,A];const d=img.data;
+   for(let j=0,k=0;j<gh;j++)for(let i=0;i<gw;i++,k++){
+    const luz=((A[k-1]||0)-(A[k+1]||0)+(A[k-gw]||0)-(A[k+gw]||0))*.9,
+     onda=Math.sin(i*.11+t/900+Math.sin(j*.07+t/1300)*2)*Math.sin(j*.13-t/1100+Math.sin(i*.05)*2),
+     v=luz+onda*onda*onda*22,p=k*4;
+    d[p]=22+v*.8;d[p+1]=56+v;d[p+2]=62+v;d[p+3]=255}
+   x.putImageData(img,0,0);
+  }else{
+   x.fillStyle="#0e1d15";x.fillRect(0,0,W,H);
+   for(const h of hojas){const ex=h.x+h.dx-mx,ey=h.y+h.dy-my,d=Math.hypot(ex,ey);let ox=0,oy=0;
+    if(d<150&&d>0){const f=(150-d)*.55;ox=ex/d*f;oy=ey/d*f}
+    h.dx+=(ox-h.dx)*.09;h.dy+=(oy-h.dy)*.09;
+    x.save();x.translate(h.x+h.dx,h.y+h.dy);x.rotate(h.a+Math.sin(t/1400+h.x*.01)*.12+(h.dx+h.dy)*.012);x.drawImage(h.s,-h.t/2,-h.t*.27,h.t,h.t*.55);x.restore()}
+  }
+ }
+ sec.addEventListener("pointermove",e=>{const r=sec.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;if(agua&&!calma)gota(mx,my,160)});
+ sec.addEventListener("pointerleave",()=>{mx=my=-999});
+ new ResizeObserver(medir).observe(sec);
+ new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(sec);
+ if(!calma)(function bucle(t){if(visible&&!document.hidden)pinta(t);requestAnimationFrame(bucle)})(0);
+});
+/* ===== Un follaje distinto por apartado ===== */
+/* de: origen de los tallos | n: cuántos | l: largo | c: curva | h: hoja [largo, ancho] | cada: separación */
+const PLANTAS={
+ bambu:    {de:"lados", n:12,l:[260,560],c:.12,g:5, cada:4,h:[58,9], col:["#3d6b45","#5d8a52"],a:.8,nudos:1},
+ pasto:    {de:"suelo", n:110,l:[25,95], c:.6, g:2, cada:0,col:["#6d8b5e","#93a878"],a:.45},
+ olivo:    {de:"arriba",n:5, l:[180,330],c:.9, g:2, cada:2,h:[30,7], col:["#7d8f73","#9aa88c"],a:.45},
+ helecho:  {de:"bajos", n:9, l:[200,400],c:1.3,g:2, cada:1,h:[46,8], col:["#2f7a5c","#4d9472"],a:.6,afina:1},
+ hiedra:   {de:"cuelga",n:13,l:[40,115], c:.25,g:2, cada:2,h:[22,20],col:["#4f7d58","#789b60"],a:.5,corazon:1},
+ eucalipto:{de:"derecha",n:5,l:[160,300],c:.7, g:2, cada:3,h:[30,28],col:["#8aa69a","#a9bdb0"],a:.4},
+ palmera:  {de:"copas", n:11,l:[240,420],c:1.5,g:3, cada:1,h:[85,6], col:["#55794a","#819458"],a:.55,afina:1},
+ monstera: {de:"bordes",n:9, l:[80,190], c:.3, g:4, cada:0,h:[190,165],col:["#1f5445","#2e6a50"],a:.8,grande:1}};
+document.querySelectorAll("[data-planta]").forEach(sec=>{
+ const P=PLANTAS[sec.dataset.planta],cv=document.createElement("canvas");cv.className="fondo";cv.setAttribute("aria-hidden","true");sec.prepend(cv);
+ const x=cv.getContext("2d"),azar=(a,b)=>a+Math.random()*(b-a);
+ let W=0,H=0,tallos=[],visible=false,mx=-999,my=-999;
+ function medir(){W=cv.width=sec.clientWidth;H=cv.height=sec.clientHeight;tallos=[];const movil=W<700,n=movil?Math.ceil(P.n*.6):P.n,PI=Math.PI;
+  for(let i=0;i<n;i++){const izq=i%2==0,k=i/n;let X,Y,a,curva=P.c*azar(.6,1.2);
+   if(P.de=="lados"){X=izq?azar(0,W*.09):W-azar(0,W*.09);Y=H+10;a=-PI/2+azar(-.08,.08);curva*=izq?1:-1}
+   if(P.de=="suelo"){X=k*W+azar(-8,8);Y=H+4;a=-PI/2+azar(-.3,.3);curva*=Math.random()<.5?1:-1}
+   if(P.de=="arriba"){X=izq?-10:W+10;Y=azar(0,160)+(i>2?H*.55:0);a=izq?azar(-.2,.6):PI-azar(-.2,.6);curva*=izq?.6:-.6}
+   if(P.de=="bajos"){X=izq?-10:W+10;Y=H+10;a=izq?-azar(.5,1.5):-PI+azar(.5,1.5);curva*=izq?1:-1}
+   if(P.de=="cuelga"){X=(i+.5)/n*W+azar(-25,25);Y=-8;a=PI/2+azar(-.2,.2);curva*=izq?1:-1}
+   if(P.de=="derecha"){X=W+10;Y=(i+.3)/n*H;a=PI+azar(-.4,.4)}
+   if(P.de=="copas"){const d=i<n/2;X=d?-10:W+10;Y=-10;a=d?azar(-.1,1.4):PI-azar(-.1,1.4);curva*=d?1:-1}
+   if(P.de=="bordes"){X=izq?-20:W+20;Y=(Math.floor(i/2)+.5)/Math.ceil(n/2)*H+azar(-60,60);a=izq?azar(-.5,.5):PI+azar(-.5,.5)}
+   tallos.push({X,Y,a,curva,l:azar(...P.l)*(movil?.6:1),col:P.col[i%2],o:0,v:0,f:azar(0,6)})}
+  pinta(0)}
+ function hoja(px,py,ang,largo,ancho,col){x.save();x.translate(px,py);x.rotate(ang);x.fillStyle=col;x.beginPath();x.moveTo(0,0);
+  if(P.grande||P.corazon){x.bezierCurveTo(-largo*.15,-ancho*.8,largo*.8,-ancho*.65,largo,0);x.bezierCurveTo(largo*.8,ancho*.65,-largo*.15,ancho*.8,0,0)}
+  else{x.quadraticCurveTo(largo*.45,-ancho,largo,0);x.quadraticCurveTo(largo*.45,ancho,0,0)}
+  x.fill();
+  if(P.grande){x.strokeStyle="#16282a";x.lineCap="round";x.lineWidth=largo*.035;for(const q of[.25,.45,.65])for(const l of[-1,1]){x.beginPath();x.moveTo(largo*q,l*ancho*.14);x.lineTo(largo*(q+.14),l*ancho*.7);x.stroke()}
+   x.strokeStyle="#ffffff30";x.lineWidth=2;x.beginPath();x.moveTo(0,0);x.lineTo(largo*.9,0);x.stroke()}
+  x.restore()}
+ function pinta(t){x.clearRect(0,0,W,H);x.globalAlpha=P.a;x.lineCap="round";const movil=W<700?.6:1;
+  for(const q of tallos){
+   const cx=q.X+Math.cos(q.a)*q.l*.6,cy=q.Y+Math.sin(q.a)*q.l*.6,dx=cx-mx,dy=cy-my,d=Math.hypot(dx,dy),R=170;
+   const meta=d<R?(Math.cos(q.a)*dy-Math.sin(q.a)*dx>0?1:-1)*(1-d/R)*.8:0;
+   q.v+=(meta-q.o)*.04;q.v*=.9;q.o+=q.v;
+   const N=14,paso=q.l/N,pts=[[q.X,q.Y,q.a]];let px=q.X,py=q.Y;
+   for(let i=1;i<=N;i++){const k=i/N,a=q.a+q.curva*k*k+(q.o+(calma?0:Math.sin(t/1300+q.f)*.05))*k;px+=Math.cos(a)*paso;py+=Math.sin(a)*paso;pts.push([px,py,a])}
+   x.strokeStyle=q.col;
+   for(let i=1;i<=N;i++){x.lineWidth=P.g*(1-i/N*.7);x.beginPath();x.moveTo(pts[i-1][0],pts[i-1][1]);x.lineTo(pts[i][0],pts[i][1]);x.stroke();
+    if(P.nudos&&i%4==0){x.lineWidth=P.g*1.7;x.beginPath();x.moveTo(pts[i][0]-4,pts[i][1]);x.lineTo(pts[i][0]+4,pts[i][1]);x.stroke()}}
+   if(P.grande){const u=pts[N];hoja(u[0],u[1],u[2],P.h[0]*movil,P.h[1]*movil*.6,q.col)}
+   else if(P.cada)for(let i=2;i<=N;i+=P.cada){const u=pts[i],m=(P.afina?1-i/N*.7:1)*movil;
+    for(const l of[-1,1]){if(P.corazon&&(i/2+(l>0))%2)continue;hoja(u[0],u[1],u[2]+l*(P.nudos?.5:1),P.h[0]*m,P.h[1]*m,q.col)}}
+  }}
+ sec.addEventListener("pointermove",e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+ sec.addEventListener("pointerleave",()=>mx=my=-999);
+ new ResizeObserver(medir).observe(sec);
+ new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(sec);
+ if(!calma)(function bucle(t){if(visible&&!document.hidden)pinta(t);requestAnimationFrame(bucle)})(0);
+});
 </script>
 </body>
 </html>
